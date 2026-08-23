@@ -1,0 +1,6 @@
+{
+  "name": "Smart Level - AI Technical Support & Operations",
+  "description": "Enterprise AI-powered technical support, ticketing, intelligent technician assignment, scheduling, SLA monitoring, client device inventory, document RAG, and maintenance management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
